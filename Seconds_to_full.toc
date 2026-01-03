@@ -1,0 +1,8 @@
+## Interface: 11506
+## Title: Seconds to Full HP
+## Notes: Shows how many seconds until you reach full health when out of combat (considers Spirit regen and item regen)
+## Author: LazyLoafs
+## Version: 1.0.0
+## SavedVariables: SecondsToFullDB
+
+Seconds_to_full.lua
